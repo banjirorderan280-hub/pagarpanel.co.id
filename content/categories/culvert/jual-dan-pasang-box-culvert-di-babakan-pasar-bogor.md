@@ -4,7 +4,7 @@ description: >-
   Jual dan Pasang Box Culvert di Babakan Pasar Bogor menyediakan produk
   berkualitas dengan harga terbaik.
 date: '2026-06-22'
-lastmod: "2026-10-14"
+lastmod: "2026-12-03"
 type: service
 categories:
   - culvert
@@ -74,4 +74,4 @@ Berikut adalah daftar harga untuk beberapa ukuran box culvert yang tersedia. Har
 
 Untuk informasi harga terkini dan penawaran khusus, serta detail lengkap mengenai harga dan ketentuan, silakan merujuk pada tabel harga yang tersedia  atau hubungi tim kami. Kualitas beton yang kami gunakan untuk pembuatan Box Culvert adalah mutu beton K350. Harga yang tercantum belum termasuk PPN 10%. Harga di atas adalah harga per buah sesuai dengan ukurannya masing-masing. Harga tersebut belum termasuk biaya pengiriman ke Babakan Pasar Bogor, namun berlaku untuk pembelian minimum tertentu.  Biaya koordinasi lapangan atau ongkos kuli merupakan tanggung jawab pembeli. Harga dapat dinegosiasikan, tergantung pada jarak pengiriman dan jumlah pesanan Anda. Untuk penawaran jasa pemasangan di Babakan Pasar Bogor, silakan hubungi kami untuk mendapatkan penawaran harga borongan. [Jual dan Pasang Box Culvert di Bantarjati Bogor](/categories/culvert/jual-dan-pasang-box-culvert-di-bantarjati-bogor/) dapat menjadi referensi tambahan untuk mempertimbangkan pilihan Anda.
 
-Jangan ragu untuk menghubungi kami hari ini untuk mendapatkan konsultasi gratis dan penawaran terbaik untuk kebutuhan proyek Anda di Babakan Pasar Bogor. Pastikan sistem drainase Anda dibangun dengan kualitas terbaik bersama PagarPanel.co.id!
+Jangan ragu untuk menghubungi kami hari ini untuk mendapatkan konsultasi gratis dan penawaran terbaik untuk kebutuhan proyek Anda di Babakan Pasar Bogor, atau lihat juga layanan [jual dan pasang box culvert di Cibatu Purwakarta](/categories/culvert/jual-dan-pasang-box-culvert-di-cibatu-purwakarta/). Pastikan sistem drainase Anda dibangun dengan kualitas terbaik bersama PagarPanel.co.id!
