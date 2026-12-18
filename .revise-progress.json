@@ -782,7 +782,22 @@
     "/categories/uditch/harga-u-ditch-beton-di-ciawi-kab-bogor/",
     "/categories/uditch/harga-u-ditch-beton-di-cibarusah-kab-bekasi/",
     "/categories/uditch/harga-u-ditch-beton-di-cibeunying-kaler-kota-bandung/",
-    "/categories/uditch/harga-u-ditch-beton-di-cibinong-kab-bogor/"
+    "/categories/uditch/harga-u-ditch-beton-di-cibinong-kab-bogor/",
+    "/categories/uditch/harga-u-ditch-beton-di-bojonggede-kab-bogor/",
+    "/categories/uditch/harga-u-ditch-beton-di-buahbatu-kota-bandung/",
+    "/categories/uditch/harga-u-ditch-beton-di-cengkareng-jakarta-barat/",
+    "/categories/uditch/harga-u-ditch-beton-di-cibodas-kota-tangerang/",
+    "/categories/uditch/harga-u-ditch-beton-di-cibungbulang-kab-bogor/",
+    "/categories/uditch/harga-u-ditch-beton-di-cicendo-kota-bandung/",
+    "/categories/uditch/harga-u-ditch-beton-di-cidadap-kota-bandung/",
+    "/categories/uditch/harga-u-ditch-beton-di-cigombong-kab-bogor/",
+    "/categories/uditch/harga-u-ditch-beton-di-cigudeg-kab-bogor/",
+    "/categories/uditch/harga-u-ditch-beton-di-cijeruk-kab-bogor/",
+    "/categories/uditch/harga-u-ditch-beton-di-cikarang-barat-kab-bekasi/",
+    "/categories/uditch/harga-u-ditch-beton-di-cikarang-pusat-kab-bekasi/",
+    "/categories/uditch/harga-u-ditch-beton-di-cikarang-selatan-kab-bekasi/",
+    "/categories/uditch/harga-u-ditch-beton-di-cikarang-timur-kab-bekasi/",
+    "/categories/uditch/harga-u-ditch-beton-di-ciledug-kota-tangerang/"
   ],
   "failed": {
     "/categories/culvert/jual-dan-pasang-box-culvert-di-abadijaya-depok/": 1,
@@ -1095,8 +1110,11 @@
     "/categories/uditch/harga-u-ditch-beton-di-bekasi-barat-kota-bekasi/": 1,
     "/categories/uditch/harga-u-ditch-beton-di-bojonggede-kab-bogor/": 1,
     "/categories/uditch/harga-u-ditch-beton-di-buahbatu-kota-bandung/": 1,
-    "/categories/uditch/harga-u-ditch-beton-di-cakung-jakarta-timur/": 1,
+    "/categories/uditch/harga-u-ditch-beton-di-cakung-jakarta-timur/": 2,
     "/categories/uditch/harga-u-ditch-beton-di-cengkareng-jakarta-barat/": 1,
-    "/categories/uditch/harga-u-ditch-beton-di-cibiru-kota-bandung/": 1
+    "/categories/uditch/harga-u-ditch-beton-di-cibiru-kota-bandung/": 2,
+    "/categories/uditch/harga-u-ditch-beton-di-cilandak-jakarta-selatan/": 1,
+    "/categories/uditch/harga-u-ditch-beton-di-cilincing-jakarta-utara/": 1,
+    "/categories/uditch/harga-u-ditch-beton-di-cilodong-depok/": 1
   }
 }
